@@ -1,0 +1,170 @@
+<!-- Luis Alejandro Londoño Valle -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formularios</title>
+</head>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  table {
+    text-align: center;
+    padding: 10px;
+    background-color: #6633cbd4;
+    color: white;
+    align-items: center;
+    width: 30rem;
+  }
+
+  td,
+  th {
+    border-bottom: solid 1px;
+    border-color: white;
+  }
+
+  .formulario-principal {
+    text-align: center;
+    padding: 10px;
+    background-color: #6633cbd4;
+    color: white;
+    width: 29rem;
+  }
+
+  input,
+  select {
+    width: 90%;
+    padding: 5px;
+    border-radius: 6px;
+    border: none;
+    margin: 5px;
+  }
+
+  .btn-enviar:hover{
+    background-color: #6633cbd4;
+    color: white;
+    border: solid 1px;
+    border-color: white;
+  }
+
+  .logo {
+    width: 100%;
+  }
+</style>
+
+<body>
+
+  <form action="" method="get" class="formulario-principal">
+    <img class="logo" src="https://assets.turismocity.com/cdn-cgi/image/format=auto/img/landing-airlines/logos/P5.png"
+      alt="Logo-Wingo">
+    <p>A continuacion diligencia el siguiente formulario para continuar con la reserva de tu vuelo</p>
+    <hr>
+    <h3>Datos del Viaje</h3>
+    <label for="fecha-ida">
+      <span>¿Que dia vas hacia tu destino?</span>
+      <input type="date" id="fecha-ida" />
+    </label>
+    <br>
+    <label for="fecha-regreso">
+      <span>¿Que dia vas retornas de tu destino?</span>
+      <input type="date" id="fecha-regreso" />
+    </label>
+    <br>
+    <label for="destino" class="form-label">Elige un destino Internacional</label>
+    <input list="destino" placeholder="Destino Internacional" />
+    <datalist id="destino">
+      <option value="Madrid">Madrid - España</option>
+      <option value="Paris">Paris - Francia</option>
+      <option value="Roma">Roma - Italia</option>
+      <option value="Rosario">Rosario - Argentina</option>
+      <option value="Napoles">Nápoles - Italia</option>
+    </datalist>
+    <hr>
+    <h3>Datos del Usuario</h3>
+    <label for="nombre">
+      <span>¿Como te llamas?</span>
+      <input type="text" id="nombre" placeholder="Tu nombre completo" />
+    </label>
+    <br>
+    <label for="tipo-identificacion">
+      <span>¿Cual es tu tipo de identificacion?</span>
+      <input list="tipo-identificacion" placeholder="Tipo de documento" />
+      <datalist id="tipo-identificacion">
+        <option selected disabled>Selecciona una opción</option>
+        <option value="CC">Cedula de Ciudadania</option>
+        <option value="TI">Tarjeta de Identidad</option>
+        <option value="CE">Cedula de Extranjeria</option>
+      </datalist>
+    </label>
+    <br>
+    <label for="numero-identificacion">
+      <span>¿Cual es tu numero de identificacion?</span>
+      <input type="text" id="numero-identificacion" placeholder="Tu numero de identificacion" />
+    </label>
+    <br>
+    <label for="correo">
+      <span>¿Cual es tu correo electronico?</span>
+      <input type="email" id="correo" placeholder="Tu correo electronico" />
+    </label>
+    <br>
+    <label for="telefono">
+      <span>¿Cual es tu numero de télefono?</span>
+      <input type="tel" id="telefono" placeholder="Tu numero de telefono" />
+    </label>
+    <br><br>
+    <span style="font-size: small;">¿Acepta los <a
+        href="https://www.wingo.com/centro-de-ayuda/politicas/politica-de-privacidad" target="_blank"
+        rel="noopener noreferrer" style="color: white;;">terminos y condiciones</a> de la Aerolinea?</span>
+    <input type="checkbox" name="terminos-condiciones" id="terminos-condiciones">
+    <br>
+    <input type="submit" value="Reservar vuelo" class="btn-enviar">
+    <hr>
+  </form>
+  <br>
+  <hr>
+  <br>
+  <table>
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>Edad</th>
+        <th>Destino</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Luis Alejandro Londoño Valle</td>
+        <td>19</td>
+        <td>Napoles</td>
+      </tr>
+      <tr>
+        <td>Esneider Alejandro Agudelo</td>
+        <td>36</td>
+        <td>Suiza</td>
+      </tr>
+      <tr>
+        <td>Hemery Perez</td>
+        <td>42</td>
+        <td>Alemania</td>
+      </tr>
+      <tr>
+        <td>Alejandro Roque Morales</td>
+        <td>24</td>
+        <td>Argentina</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+
+</html>
